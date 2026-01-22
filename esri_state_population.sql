@@ -1,0 +1,53 @@
+-- MySQL dump 10.13  Distrib 8.0.38, for macos14 (arm64)
+--
+-- Host: localhost    Database: esri
+-- ------------------------------------------------------
+-- Server version	9.0.1
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `state_population`
+--
+
+DROP TABLE IF EXISTS `state_population`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `state_population` (
+  `id` bigint NOT NULL AUTO_INCREMENT,
+  `state_name` varchar(255) DEFAULT NULL,
+  `population` bigint DEFAULT NULL,
+  `date_updated` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=36 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `state_population`
+--
+
+LOCK TABLES `state_population` WRITE;
+/*!40000 ALTER TABLE `state_population` DISABLE KEYS */;
+INSERT INTO `state_population` VALUES (1,'North Carolina',10765678,'2026-01-22 14:20:12'),(2,'Indiana',6879052,'2026-01-22 14:20:12'),(3,'Maine',1377216,'2026-01-22 14:20:12'),(4,'Alabama',5098606,'2026-01-22 14:20:12'),(5,'Arkansas',3055695,'2026-01-22 14:20:12'),(6,'Nebraska',1994532,'2026-01-22 14:20:12'),(7,'Massachusetts',7121186,'2026-01-22 14:20:12'),(8,'Colorado',5971129,'2026-01-22 14:20:12'),(9,'Missouri',6208310,'2026-01-22 14:20:12'),(10,'Alaska',732320,'2026-01-22 14:20:12'),(11,'North Dakota',132354,'2026-01-22 14:20:12'),(12,'Arizona',7427991,'2026-01-22 14:20:12'),(13,'Nevada',3228249,'2026-01-22 14:20:12'),(14,'New York',20113414,'2026-01-22 14:20:12'),(15,'District of Columbia',700690,'2026-01-22 14:20:12'),(16,'Montana',1122044,'2026-01-22 14:20:12'),(17,'Kentucky',4547961,'2026-01-22 14:20:12'),(18,'Hawaii',1466064,'2026-01-22 14:20:12'),(19,'Minnesota',5798827,'2026-01-22 14:20:12'),(20,'Kansas',2952421,'2026-01-22 14:20:12'),(21,'California',39877642,'2026-01-22 14:20:12'),(22,'Florida',22381338,'2026-01-22 14:20:12'),(23,'Delaware',1021276,'2026-01-22 14:20:12'),(24,'New Jersey',9398155,'2026-01-22 14:20:12'),(25,'Michigan',10098040,'2026-01-22 14:20:12'),(26,'Mississippi',2964164,'2026-01-22 14:20:12'),(27,'Iowa',3226869,'2026-01-22 14:20:12'),(28,'New Mexico',2127919,'2026-01-22 14:20:12'),(29,'Illinois',12719013,'2026-01-22 14:20:12'),(30,'New Hampshire',1401426,'2026-01-22 14:20:12'),(31,'Connecticut',0,'2026-01-22 14:20:12'),(32,'Louisiana',4673107,'2026-01-22 14:20:12'),(33,'Georgia',11033083,'2026-01-22 14:20:12'),(34,'Maryland',6259408,'2026-01-22 14:20:12'),(35,'Idaho',1955585,'2026-01-22 14:20:12');
+/*!40000 ALTER TABLE `state_population` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2026-01-22 16:28:47
